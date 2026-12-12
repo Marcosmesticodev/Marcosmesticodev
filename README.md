@@ -67,26 +67,22 @@ Meu foco é transformar problemas reais — de análise de negócios e engenhari
 | **Versionamento & Cloud** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) |
 
 ---
+### 📂 Atuação na Liga & Projetos Pessoais
 
-### 📂 Vitrine de Projetos & Contribuições
+#### 🏗️ Contribuições Técnicas — Liga de Data Science (LigaDS-UNICAMP)
+*Atuação como membro na estruturação de repositórios, deploy em nuvem e identidade técnica da organização (sem exposição de dados internos):*
 
-#### 🌐 Projetos Próprios & Aplicações Interativas
-*Soluções públicas desenvolvidas por mim, do tratamento de dados à interface web:*
-
-| Projeto | Problema & Solução Técnica | Acesso |
-| :--- | :--- | :--- |
-| **FakeNews Analytics** | Classificador de notícias em inglês (TF-IDF + Regressão Logística) com explicabilidade em tempo real das palavras mais influentes | [![App](https://img.shields.io/badge/Ver_App-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://seu-link-streamlit.app) [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Marcosmesticodev) |
-| **Calculadora de Notas Unicamp** | Simulador interativo de médias, exames e cenários de aprovação para estudantes de graduação da Unicamp | [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Marcosmesticodev) |
-
-#### 🏗️ Contribuições Técnicas & Engenharia de Software (LigaDS-UNICAMP)
-*Atuação em infraestrutura, padronização e entrega técnica (sem exposição de dados internos):*
-
-| Frente de Contribuição | Escopo Técnico & Entregáveis |
+| Frente de Atuação | Escopo Técnico & Entregáveis |
 | :--- | :--- |
-| **Arquitetura & Deploy em Nuvem** | Reestruturação de projetos analíticos para arquitetura modular (`src/`, `models/`), serialização de modelos (`joblib`) e deploy contínuo no Streamlit Cloud |
-| **Padronização & Documentação** | Criação de templates de repositórios, documentação técnica (`README.md`) e boas práticas de versionamento com Git/GitHub para equipes de dados |
-| **Automação & Vitrine Institucional** | Desenvolvimento da identidade visual em SVG e estruturação do portfólio público da organização no GitHub |
+| **Arquitetura & Deploy em Nuvem** | Reestruturação de projetos analíticos da Liga para arquitetura modular (`src/`, `models/`), serialização de modelos (`joblib`) e implantação contínua no Streamlit Cloud |
+| **Padronização & Versionamento** | Criação de templates de repositórios, documentação técnica (`README.md`) e organização de fluxos com Git/GitHub para equipes de dados |
+| **Vitrine Institucional & Visual** | Desenvolvimento da identidade visual em SVG e estruturação do portfólio público da organização no GitHub |
 
+#### 💻 Projetos Pessoais & Estudos Acadêmicos
+*Espaço reservado para meus repositórios individuais, simulações de engenharia e aplicações próprias:*
+
+| Projeto | Descrição & Tecnologias | Repositório |
+| [![GitHub](https://img.shields.io/badge/Explorar_Repositórios-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Marcosmesticodev?tab=repositories) |
 ---
 
 ### 🤝 Contato & Conexões
