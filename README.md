@@ -1,16 +1,103 @@
-## Hi there 👋
+<div align="center">
+  <img src="./banner.svg" alt="Banner Marcos Paulo" width="100%"/>
+  <br/><br/>
+  <a href="#-vitrine-de-projetos">
+    <img src="https://img.shields.io/badge/PORTFÓLIO_DE_PROJETOS-F59E0B?style=for-the-badge&logo=github&logoColor=0B132B" alt="Portfólio"/>
+  </a>
+  <a href="#-stack-tecnológica">
+    <img src="https://img.shields.io/badge/STACK_TECNOLÓGICA-1E293B?style=for-the-badge&logo=python&logoColor=white" alt="Stack"/>
+  </a>
+  <a href="#-contato--conexões">
+    <img src="https://img.shields.io/badge/CONTATO_&_LINKEDIN-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="Contato"/>
+  </a>
+</div>
 
-<!--
-**Marcosmesticodev/Marcosmesticodev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 👨‍💻 Sobre Mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Graduando na **UNICAMP (Limeira)** e membro ativo da **Liga de Data Science da Unicamp (LigaDS)**, onde atuo no desenvolvimento, estruturação e deploy de soluções orientadas a dados, modelagem preditiva e agentes inteligentes.
+
+Meu foco é transformar problemas reais — de análise de negócios e engenharia até processamento de linguagem natural — em **aplicações completas e interativas**, cobrindo desde a limpeza e modelagem estatística até a interface web em produção.
+
+---
+
+### 🎯 O Que Eu Construo (Frentes de Atuação)
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>📊 Ciência de Dados & NLP</h4>
+      <p><em>Modelagem preditiva e análise</em></p>
+      <ul>
+        <li>Classificação de textos e NLP (TF-IDF, Regressão Logística, NLTK)</li>
+        <li>Análise exploratória (EDA) e validação estatística</li>
+        <li>Explicabilidade de modelos e análise de viés</li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🚀 Apps & Engenharia de Dados</h4>
+      <p><em>Soluções ponta a ponta</em></p>
+      <ul>
+        <li>Aplicações web interativas em <strong>Streamlit</strong></li>
+        <li>Pipelines de ETL e tratamento em Python e SQL</li>
+        <li>Versionamento, arquitetura modular e deploy em nuvem</li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🤖 IA Aplicada & Engenharia</h4>
+      <p><em>Automação e modelagem técnica</em></p>
+      <ul>
+        <li>Agentes inteligentes e automação de fluxos</li>
+        <li>Simulações numéricas e otimização</li>
+        <li>Documentação técnica e reprodutibilidade</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🛠️ Stack Tecnológica
+
+| Camada | Tecnologias Utilizadas |
+| :--- | :--- |
+| **Linguagens & Dados** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white) |
+| **ML, NLP & Visualização** | ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white) |
+| **Versionamento & Cloud** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) |
+
+---
+
+### 📂 Vitrine de Projetos
+
+#### 🌐 Aplicações Interativas (Deploy em Streamlit)
+*Soluções completas com interface web pronta para uso no navegador:*
+
+| Projeto | Problema & Solução | Acesso |
+| :--- | :--- | :--- |
+| **FakeNews Analytics** | Classificação de notícias (TF-IDF + Regressão Logística) com explicabilidade de palavras mais influentes | [![App](https://img.shields.io/badge/Ver_App-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://seu-link-streamlit.app) [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/LigaDS-UNICAMP/FakeNews_Analytics) |
+| **Calculadora de Notas Unicamp** | Simulador interativo de médias, exames e aprovação para graduandos da Unicamp | [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/LigaDS-UNICAMP) |
+
+#### 🔬 Estudos Analíticos, Modelagem & Projetos na LigaDS
+*Pipelines, notebooks de pesquisa e soluções desenvolvidas em equipe:*
+
+| Projeto | Escopo Técnico & Contribuição | Repositório |
+| :--- | :--- | :--- |
+| **Contribuições LigaDS-UNICAMP** | Desenvolvimento de arquiteturas modulares, deploys em Streamlit e documentação técnica de projetos da Liga | [![LigaDS](https://img.shields.io/badge/Organização-F59E0B?style=flat-square&logo=github&logoColor=black)](https://github.com/LigaDS-UNICAMP) |
+| *(Adicione seu próximo projeto)* | *Descrição rápida do dataset, algoritmo utilizado e principal métrica alcançada* | [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Marcosmesticodev) |
+
+---
+
+### 🤝 Contato & Conexões
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/SEU-LINKEDIN" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:seu-email@dac.unicamp.br">
+    <img src="https://img.shields.io/badge/Email_Institucional-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://github.com/LigaDS-UNICAMP" target="_blank">
+    <img src="https://img.shields.io/badge/LigaDS_UNICAMP-F59E0B?style=for-the-badge&logo=github&logoColor=0B132B" alt="LigaDS"/>
+  </a>
+</div>
