@@ -82,6 +82,7 @@ Meu foco é transformar problemas reais — de análise de negócios e engenhari
 *Espaço reservado para meus repositórios individuais, simulações de engenharia e aplicações próprias:*
 
 | Projeto | Descrição & Tecnologias | Repositório |
+
 | [![GitHub](https://img.shields.io/badge/Explorar_Repositórios-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Marcosmesticodev?tab=repositories) |
 ---
 
