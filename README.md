@@ -1,5 +1,4 @@
-<img src="https://github.com/Marcosmesticodev/Marcosmesticodev/blob/main/banner.svg?raw=true" alt="Banner Marcos Paulo" width="100%"/>
-
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B132B,100:1C2541&height=220§ion=header&text=Marcos%20Paulo%20Mesti%C3%A7o&fontSize=44&fontColor=FFFFFF&fontAlignY=42&desc=Engenharia%20%E2%80%A2%20Ci%C3%AAncia%20de%20Dados,%20ML%20%26%20IA%20Aplicada%20%7C%20UNICAMP%20(LigaDS)&descSize=18&descAlignY=66&descColor=FBBF24" width="100%" alt="Banner Marcos Paulo"/>
 ---
 
 ### 👨‍💻 Sobre Mim
