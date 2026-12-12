@@ -1,16 +1,4 @@
-<div align="center">
-  <img src="./banner.svg" alt="Banner Marcos Paulo" width="100%"/>
-  <br/><br/>
-  <a href="#-vitrine-de-projetos--contribuições">
-    <img src="https://img.shields.io/badge/PORTFÓLIO_&_CONTRIBUIÇÕES-F59E0B?style=for-the-badge&logo=github&logoColor=0B132B" alt="Portfólio"/>
-  </a>
-  <a href="#-stack-tecnológica">
-    <img src="https://img.shields.io/badge/STACK_TECNOLÓGICA-1E293B?style=for-the-badge&logo=python&logoColor=white" alt="Stack"/>
-  </a>
-  <a href="#-contato--conexões">
-    <img src="https://img.shields.io/badge/CONTATO_&_LINKEDIN-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="Contato"/>
-  </a>
-</div>
+<img src="https://github.com/Marcosmesticodev/Marcosmesticodev/blob/main/banner.svg?raw=true" alt="Banner Marcos Paulo" width="100%"/>
 
 ---
 
