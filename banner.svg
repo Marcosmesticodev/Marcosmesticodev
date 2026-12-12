@@ -1,1 +1,8 @@
-
+<svg width="1200" height="240" viewBox="0 0 1200 240" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="240" rx="12" fill="#0B132B" />
+  <rect x="0" y="0" width="1200" height="6" fill="#F59E0B" />
+  <rect x="0" y="234" width="1200" height="6" fill="#F59E0B" />
+  <text x="600" y="105" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Marcos Paulo Mestiço</text>
+  <text x="600" y="152" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#FBBF24" text-anchor="middle">Engenharia • Ciência de Dados, Machine Learning &amp; IA Aplicada</text>
+  <text x="600" y="192" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#94A3B8" text-anchor="middle">UNICAMP Limeira • Membro da Liga de Data Science (LigaDS)</text>
+</svg>
