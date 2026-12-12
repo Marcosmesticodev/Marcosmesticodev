@@ -1,0 +1,25 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B132B" />
+      <stop offset="100%" stop-color="#1C2541" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="14" fill="url(#bg)" />
+  <rect x="0" y="0" width="1200" height="6" fill="url(#accent)" />
+  <rect x="0" y="254" width="1200" height="6" fill="url(#accent)" />
+  
+  <text x="600" y="115" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+    Marcos Paulo Mestiço
+  </text>
+  <text x="600" y="162" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#FBBF24" text-anchor="middle">
+    Engenharia • Ciência de Dados, Machine Learning &amp; IA Aplicada
+  </text>
+  <text x="600" y="202" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#94A3B8" text-anchor="middle">
+    UNICAMP Limeira • Membro da Liga de Data Science (LigaDS)
+  </text>
+</svg>
