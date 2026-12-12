@@ -1,8 +1,8 @@
 <div align="center">
   <img src="./banner.svg" alt="Banner Marcos Paulo" width="100%"/>
   <br/><br/>
-  <a href="#-vitrine-de-projetos">
-    <img src="https://img.shields.io/badge/PORTFÓLIO_DE_PROJETOS-F59E0B?style=for-the-badge&logo=github&logoColor=0B132B" alt="Portfólio"/>
+  <a href="#-vitrine-de-projetos--contribuições">
+    <img src="https://img.shields.io/badge/PORTFÓLIO_&_CONTRIBUIÇÕES-F59E0B?style=for-the-badge&logo=github&logoColor=0B132B" alt="Portfólio"/>
   </a>
   <a href="#-stack-tecnológica">
     <img src="https://img.shields.io/badge/STACK_TECNOLÓGICA-1E293B?style=for-the-badge&logo=python&logoColor=white" alt="Stack"/>
@@ -16,9 +16,9 @@
 
 ### 👨‍💻 Sobre Mim
 
-Graduando na **UNICAMP (Limeira)** e membro ativo da **Liga de Data Science da Unicamp (LigaDS)**, onde atuo no desenvolvimento, estruturação e deploy de soluções orientadas a dados, modelagem preditiva e agentes inteligentes.
+Graduando na **UNICAMP (Limeira)** e membro ativo da **Liga de Data Science da Unicamp (LigaDS)**, onde contribuo com a arquitetura de software, organização de repositórios, pipelines de dados e implantação de aplicações interativas em nuvem.
 
-Meu foco é transformar problemas reais — de análise de negócios e engenharia até processamento de linguagem natural — em **aplicações completas e interativas**, cobrindo desde a limpeza e modelagem estatística até a interface web em produção.
+Meu foco é transformar problemas reais — de análise de negócios e engenharia até processamento de linguagem natural — em **produtos de dados completos**, cobrindo desde a preparação e modelagem estatística até o deploy em produção.
 
 ---
 
@@ -32,16 +32,16 @@ Meu foco é transformar problemas reais — de análise de negócios e engenhari
       <ul>
         <li>Classificação de textos e NLP (TF-IDF, Regressão Logística, NLTK)</li>
         <li>Análise exploratória (EDA) e validação estatística</li>
-        <li>Explicabilidade de modelos e análise de viés</li>
+        <li>Explicabilidade de modelos e mitigação de viés</li>
       </ul>
     </td>
     <td width="33%" valign="top">
-      <h4>🚀 Apps & Engenharia de Dados</h4>
+      <h4>🚀 Engenharia & Apps de Dados</h4>
       <p><em>Soluções ponta a ponta</em></p>
       <ul>
         <li>Aplicações web interativas em <strong>Streamlit</strong></li>
         <li>Pipelines de ETL e tratamento em Python e SQL</li>
-        <li>Versionamento, arquitetura modular e deploy em nuvem</li>
+        <li>Modularização de código, versionamento e deploy em nuvem</li>
       </ul>
     </td>
     <td width="33%" valign="top">
@@ -50,7 +50,7 @@ Meu foco é transformar problemas reais — de análise de negócios e engenhari
       <ul>
         <li>Agentes inteligentes e automação de fluxos</li>
         <li>Simulações numéricas e otimização</li>
-        <li>Documentação técnica e reprodutibilidade</li>
+        <li>Padronização técnica e documentação de projetos</li>
       </ul>
     </td>
   </tr>
@@ -68,23 +68,24 @@ Meu foco é transformar problemas reais — de análise de negócios e engenhari
 
 ---
 
-### 📂 Vitrine de Projetos
+### 📂 Vitrine de Projetos & Contribuições
 
-#### 🌐 Aplicações Interativas (Deploy em Streamlit)
-*Soluções completas com interface web pronta para uso no navegador:*
+#### 🌐 Projetos Próprios & Aplicações Interativas
+*Soluções públicas desenvolvidas por mim, do tratamento de dados à interface web:*
 
-| Projeto | Problema & Solução | Acesso |
+| Projeto | Problema & Solução Técnica | Acesso |
 | :--- | :--- | :--- |
-| **FakeNews Analytics** | Classificação de notícias (TF-IDF + Regressão Logística) com explicabilidade de palavras mais influentes | [![App](https://img.shields.io/badge/Ver_App-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://seu-link-streamlit.app) [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/LigaDS-UNICAMP/FakeNews_Analytics) |
-| **Calculadora de Notas Unicamp** | Simulador interativo de médias, exames e aprovação para graduandos da Unicamp | [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/LigaDS-UNICAMP) |
+| **FakeNews Analytics** | Classificador de notícias em inglês (TF-IDF + Regressão Logística) com explicabilidade em tempo real das palavras mais influentes | [![App](https://img.shields.io/badge/Ver_App-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://seu-link-streamlit.app) [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Marcosmesticodev) |
+| **Calculadora de Notas Unicamp** | Simulador interativo de médias, exames e cenários de aprovação para estudantes de graduação da Unicamp | [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Marcosmesticodev) |
 
-#### 🔬 Estudos Analíticos, Modelagem & Projetos na LigaDS
-*Pipelines, notebooks de pesquisa e soluções desenvolvidas em equipe:*
+#### 🏗️ Contribuições Técnicas & Engenharia de Software (LigaDS-UNICAMP)
+*Atuação em infraestrutura, padronização e entrega técnica (sem exposição de dados internos):*
 
-| Projeto | Escopo Técnico & Contribuição | Repositório |
-| :--- | :--- | :--- |
-| **Contribuições LigaDS-UNICAMP** | Desenvolvimento de arquiteturas modulares, deploys em Streamlit e documentação técnica de projetos da Liga | [![LigaDS](https://img.shields.io/badge/Organização-F59E0B?style=flat-square&logo=github&logoColor=black)](https://github.com/LigaDS-UNICAMP) |
-| *(Adicione seu próximo projeto)* | *Descrição rápida do dataset, algoritmo utilizado e principal métrica alcançada* | [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Marcosmesticodev) |
+| Frente de Contribuição | Escopo Técnico & Entregáveis |
+| :--- | :--- |
+| **Arquitetura & Deploy em Nuvem** | Reestruturação de projetos analíticos para arquitetura modular (`src/`, `models/`), serialização de modelos (`joblib`) e deploy contínuo no Streamlit Cloud |
+| **Padronização & Documentação** | Criação de templates de repositórios, documentação técnica (`README.md`) e boas práticas de versionamento com Git/GitHub para equipes de dados |
+| **Automação & Vitrine Institucional** | Desenvolvimento da identidade visual em SVG e estruturação do portfólio público da organização no GitHub |
 
 ---
 
